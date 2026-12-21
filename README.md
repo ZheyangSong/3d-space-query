@@ -1,5 +1,7 @@
 # 3d-space-query
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 ## Planned development work:
 
 - [x] add a JS version of the single-threaded implementation
@@ -39,5 +41,3 @@
 
 - index 100000 boxes + check 50000 targets
   ![index 100000 boxes + check 50000 targets](screenshots/100000_50000.png)
-
-[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)

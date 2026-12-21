@@ -1,12 +1,13 @@
 # 3d-space-query
 
 ## Planned development work:
+
 - [x] add a JS version of the single-threaded implementation
 - [x] add a WASM verion of the single-threaded implementation
 - [x] add basic UTs monitoring the different implementations' correctness
   - [x] JS implementation (single-threaded)
   - [x] WASM implementation (single-threaded)
-- [x] add basic script running benchmark tasks against different implmenetations. And set up intuitive speed/performance expectation. 
+- [x] add basic script running benchmark tasks against different implmenetations. And set up intuitive speed/performance expectation.
   - in term of speed:
     - multi-threaded is faster than single threaded
     - wasm is faster than JS (wasm searching is significantly slower in browser at this moment, needs further investigation.)
@@ -29,11 +30,14 @@
 - [ ] (bonus) migrate multi-threaded implementations to GPU if possible
 
 ## Example Screenshots:
-* index 5000 boxes + check 50000 targets
+
+- index 5000 boxes + check 50000 targets
   ![index 5000 boxes + check 50000 targets](screenshots/5000_50000.png)
 
-* index 50000 boxes + check 50000 targets
+- index 50000 boxes + check 50000 targets
   ![index 50000 boxes + check 50000 targets](screenshots/50000_50000.png)
 
-* index 100000 boxes + check 50000 targets
+- index 100000 boxes + check 50000 targets
   ![index 100000 boxes + check 50000 targets](screenshots/100000_50000.png)
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
